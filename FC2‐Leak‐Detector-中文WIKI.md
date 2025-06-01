@@ -1,6 +1,4 @@
-# [FC2-Leak-Detector](https://github.com/FC2-Research-Club/FC2-Leak-Detector) 中文WIKI
-
-## 目录
+  ## 目录
 
 - [项目介绍](#project-introduction)
 - [安装配置](#installation-setup)
